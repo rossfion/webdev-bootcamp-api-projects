@@ -5,11 +5,11 @@ A collection of exercises and capstone projects built while completing the backe
 ## 📂 Repository Structure
 
 ```text
-├── 1-Tacotown-Exercise/      # JSON parsing & Express routing (Taco Town)
-├── 2-Bored-API-Exercise/     # Making server-side HTTP requests with Axios
-├── postgresql-projects/      # Relational databases, SQL queries & pg integration
-├── capstone-api/             # Capstone Project: Public API Integration
-└── capstone-database/        # Capstone Project: Full-Stack App with PostgreSQL
+├── 1-Tacotown-Exercise/        # JSON parsing & Express routing (Taco Town)
+├── 2-Bored-API-Exercise/       # Making server-side HTTP requests with Axios
+├── 3-Capstone-API-Project/     # Capstone Project: Public API Integration (The Met Collection API)
+├── postgresql-projects/        # Relational databases, SQL queries & pg integration
+└── capstone-database/          # Capstone Project: Full-Stack App with PostgreSQL
 ```
 
 _(Folder names will be updated as each section is completed.)_
@@ -28,13 +28,13 @@ _(Folder names will be updated as each section is completed.)_
 
    ```bash
    git clone https://github.com/rossfion/webdev-bootcamp-api-projects.git
-   cd YOUR-REPO-NAME
+   cd webdev-bootcamp-api-projects
    ```
 
 2. **Navigate into a specific project folder:**
 
    ```bash
-   cd 1-Tacotown-Exercise
+   cd 3-Capstone-API-Project
    ```
 
 3. **Install dependencies:**
@@ -58,6 +58,6 @@ _(Folder names will be updated as each section is completed.)_
 
 - [x] **JSON & Express Routing:** Taco Town recipe selector
 - [x] **Axios:** Consuming external REST APIs (Bored API)
+- [x] **Capstone 4:** Public API web application (The Met Collection API v1 & v1.1)
 - [ ] **PostgreSQL:** Database design & CRUD operations
-- [ ] **Capstone 1:** Public API web application
 - [ ] **Capstone 2:** Database-backed web application

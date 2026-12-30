@@ -1,0 +1,73 @@
+<%- include('partials/header.ejs') %>
+
+<div class="container my-4">
+  <div class="response-area row mb-4">
+    <div class="col-md-12">
+
+      <% if (locals.message) { %>
+        <p class="alert alert-info"><%= message %></p>
+      <% } %>
+
+      <% if (locals.error) { %>
+        <div class="alert alert-danger"><%= error %></div>
+      <% } %>
+
+      <% if (locals.summary) { %>
+        <div class="card p-3">
+          <h3><%= summary.title %></h3>
+          <p><strong>Total Objects Found:</strong> <%= summary.total.toLocaleString() %></p>
+          <p><strong>First 20 Sample Object IDs:</strong> <%= summary.sampleIds.join(", ") %></p>
+          <small class="text-muted">Copy any ID above into the Id box below and click "OBJECT BY ID" to view its details.</small>
+        </div>
+      <% } %>
+
+      <% if (locals.artwork) { %>
+        <div class="card p-4">
+          <div class="row">
+            <% if (artwork.primaryImageSmall) { %>
+              <div class="col-md-4 mb-3">
+                <img src="<%= artwork.primaryImageSmall %>" alt="<%= artwork.title %>" class="img-fluid rounded">
+              </div>
+            <% } %>
+            <div class="<%= artwork.primaryImageSmall ? 'col-md-8' : 'col-md-12' %>">
+              <h2><%= artwork.title || "Untitled" %></h2>
+              <p class="lead mb-2"><%= artwork.artistDisplayName || "Unknown Artist" %> <%= artwork.artistDisplayBio ? `(${artwork.artistDisplayBio})` : "" %></p>
+              <ul class="list-unstyled">
+                <li><strong>Date:</strong> <%= artwork.objectDate || "N/A" %></li>
+                <li><strong>Medium:</strong> <%= artwork.medium || "N/A" %></li>
+                <li><strong>Dimensions:</strong> <%= artwork.dimensions || "N/A" %></li>
+                <li><strong>Department:</strong> <%= artwork.department || "N/A" %></li>
+                <li><strong>Accession Number:</strong> <%= artwork.accessionNumber || "N/A" %></li>
+                <li><strong>Object ID:</strong> <%= artwork.objectID %></li>
+              </ul>
+              <% if (artwork.objectURL) { %>
+                <a href="<%= artwork.objectURL %>" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm">View on The Met Website</a>
+              <% } %>
+            </div>
+          </div>
+        </div>
+      <% } %>
+
+    </div>
+  </div>
+
+  <form id="myForm" method="post">
+    <label for="idInput">Id:</label>
+    <input type="text" id="idInput" name="objectID" placeholder="e.g. 437133">
+
+    <label for="submit">Route:</label>
+    <input id="get-objects" type="submit" value="GET ALL" formaction="/get-objects">
+    <input id="get-departmentIds" type="submit" value="DEPARTMENT IDs" formaction="/get-departmentIds">
+    <input id="get-metadataDate" type="submit" value="METADATA DATE" formaction="/get-metadataDate">
+    <input id="get-object" type="submit" value="OBJECT BY ID" formaction="/get-object">
+
+    <div class="mt-3">
+      <label for="searchInput">Keyword / Artist:</label>
+      <input type="text" id="searchInput" name="searchQuery" placeholder="e.g. Van Gogh">
+      <input id="search-artworks" type="submit" value="SEARCH (v1.1)" formaction="/search">
+    </div>
+
+  </form>
+</div>
+
+<%- include('partials/footer.ejs') %>
