@@ -5,11 +5,11 @@ A collection of exercises and capstone projects built while completing the backe
 ## 📂 Repository Structure
 
 ```text
-├── tacotown-exercise/      # JSON parsing & Express routing (Taco Town)
-├── axios-exercises/        # Making server-side HTTP requests with Axios
-├── postgresql-projects/    # Relational databases, SQL queries & pg integration
-├── capstone-api/           # Capstone Project: Public API Integration
-└── capstone-database/      # Capstone Project: Full-Stack App with PostgreSQL
+├── 1-Tacotown-Exercise/      # JSON parsing & Express routing (Taco Town)
+├── 2-Bored-API-Exercise/     # Making server-side HTTP requests with Axios
+├── postgresql-projects/      # Relational databases, SQL queries & pg integration
+├── capstone-api/             # Capstone Project: Public API Integration
+└── capstone-database/        # Capstone Project: Full-Stack App with PostgreSQL
 ```
 
 _(Folder names will be updated as each section is completed.)_
@@ -20,21 +20,21 @@ _(Folder names will be updated as each section is completed.)_
 - **Templating:** EJS
 - **HTTP Client:** Axios
 - **Database:** PostgreSQL (`pg`)
-- **Tools:** Git, GitHub, Postman
+- **Tools:** Git, GitHub, Bruno (Postman alternative)
 
 ## 🚀 How to Run Any Project Locally
 
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com
+   git clone https://github.com/rossfion/webdev-bootcamp-api-projects.git
    cd YOUR-REPO-NAME
    ```
 
 2. **Navigate into a specific project folder:**
 
    ```bash
-   cd tacotown-exercise
+   cd 1-Tacotown-Exercise
    ```
 
 3. **Install dependencies:**
@@ -47,15 +47,17 @@ _(Folder names will be updated as each section is completed.)_
    Create a `.env` file in the project folder and add your keys/credentials.
 
 5. **Start the server:**
+
    ```bash
    node index.js
    ```
+
    Open your browser and visit `http://localhost:3000`.
 
 ## 📌 Progress Log
 
 - [x] **JSON & Express Routing:** Taco Town recipe selector
-- [ ] **Axios:** Consuming external REST APIs
+- [x] **Axios:** Consuming external REST APIs (Bored API)
 - [ ] **PostgreSQL:** Database design & CRUD operations
 - [ ] **Capstone 1:** Public API web application
 - [ ] **Capstone 2:** Database-backed web application
